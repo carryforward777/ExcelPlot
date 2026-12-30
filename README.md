@@ -6,7 +6,7 @@
 ### 从 255 条，到百万条曲线
 ### From 255 Series to One Million Curves
 
-![ExcelPlot Performance Benchmark](excelplot-benchmark.png)
+![ExcelPlot Performance Benchmark](./Unknown.png)
 
 A high-capacity desktop data visualization tool designed for
 industrial measurement, quality engineering and scientific analysis.
