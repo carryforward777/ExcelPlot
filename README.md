@@ -1,5 +1,20 @@
 # ExcelPlot · 曲线工作簿 V11
 
+
+# ExcelPlot — Million-Curve Visualization
+
+### 从 255 条，到百万条曲线
+### From 255 Series to One Million Curves
+
+![ExcelPlot Performance Benchmark](excelplot-benchmark.png)
+
+A high-capacity desktop data visualization tool designed for
+industrial measurement, quality engineering and scientific analysis.
+
+专为工业测量、质量工程及科研数据分析设计的海量数据可视化工具。
+
+[Download / 下载最新版](https://github.com/carryforward777/ExcelPlot/releases/latest)
+
 从 Excel 或 CSV 里把一批产品的测量曲线画在同一张图上，框选异常区域，找到对应的产品编号和原始行号。中文桌面程序，数据在本机处理。
 
 **每条 357 个测量点时，V10 普通模式已验证 10 万条，V11 海量模式的绘图引擎已验证 100 万条。** 下面区分了完整界面测试和独立渲染测试。所有数字表示已经跑通的规模，实际容量还取决于数据、设备和可接受的等待时间。
